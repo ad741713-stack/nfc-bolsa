@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Identificación de bolsa</title>
+<style>
+* { box-sizing: border-box; }
+body {
+margin: 0;
+min-height: 100vh;
+display: grid;
+place-items: center;
+padding: 20px;
+font-family: system-ui, -apple-system, sans-serif;
+background:
+radial-gradient(circle at top left, #3b82f6),
+radial-gradient(circle at bottom right, #1e13e8),
+linear-gradient(135deg, #090d16 0%, #000000 100%);
+color: #f8fafc;
+}
+.card {
+position: relative;
+width: 100%;
+max-width: 410px;
+padding: 30px 24px;
+border-radius: 26px;
+background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.02) 100%);
+box-shadow: 0 22px 55px rgba(0, 0, 0, 0.45);
+text-align: center;
+overflow: hidden;
+border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.card::before {
+content: '';
+position: absolute;
+top: 10px;
+left: 50%;
+transform: translateX(-50%);
+width: 60px;
+height: 4px;
+border-radius: 999px;
+background: rgba(255,255,255,0.2);
+}
+.photo {
+width: 132px;
+height: 132px;
+object-fit: cover;
+border-radius: 50%;
+border: 3px solid #facc15;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+margin: 12px auto 12px;
+display: block;
+}
+.label {
+margin: 8px 0 6px;
+font-size: 0.85rem;
+letter-spacing: 0.45em;
+color: #facc15;
+opacity: 0.85;
+}
+.owner {
+margin: 0 0 20px;
+font-size: 1.45rem;
+font-weight: 900;
+line-height: 1.25;
+background: linear-gradient(90deg, #fff, #cbd5e1);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+.call-box {
+padding: 16px;
+border-radius: 18px;
+background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(0,0,0,0.2) 100%);
+border: 1px solid rgba(255, 191, 105, 0.2);
+margin-bottom: 20px;
+}
+.call-label {
+margin: 0 0 8px;
+font-size: 0.9rem;
+font-weight: 700;
+color: #fed7aa;
+}
+.phone {
+display: inline-block;
+padding: 12px 20px;
+border-radius: 999px;
+background: linear-gradient(90deg, #facc15, #eab308);
+color: #090d16;
+text-decoration: none;
+font-weight: 900;
+font-size: 1.15rem;
+box-shadow: 0 8px 24px rgba(250, 204, 21, 0.3);
+}
+.verse {
+margin: 0;
+padding: 16px 18px;
+border-radius: 18px;
+background: rgba(2, 6, 23, 0.65);
+border-left: 4px solid #38bdf8;
+border-right: 4px solid #472be6;
+font-style: italic;
+font-size: 1rem;
+line-height: 1.55;
+color: #f1f5f9;
+}
+.verse span {
+display: block;
+margin-top: 8px;
+font-style: normal;
+font-weight: 700;
+font-size: 0.85rem;
+color: #7dd3fc;
+}
+</style>
+</head>
+<body>
+<main class="card">
+<img class="photo" src="FB324618-A710-4F4A-AAF2-0AE05AE62EA3.jpeg" alt="Foto de Ángel David de los Santos Martínez" />
+<p class="label">Esta bolsa le pertenece a:</p>
+<h1 class="owner">Ángel David de los Santos Martínez</h1>
+<section class="call-box">
+<p class="call-label">Si se pierde llamar al:</p>
+<a class="phone" href="tel:+18098213574">+1 (809) 821-3574</a>
+</section>
+<blockquote class="verse">
+"Todo lo puedo en Cristo que me fortalece."
+<span>— Filipenses 4:13</span>
+</blockquote>
+</main>
+</body>
+</html
